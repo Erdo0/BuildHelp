@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motherboard Cable Navigation | BuildHelp</title>
+  <link rel="icon" href="fan.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="motherboard-navigation.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-main">
+      <a class="home-logo" href="index.html" aria-label="BuildHelp home">
+        <img src="fan.svg" alt=""><span>Build<strong>Help</strong></span>
+      </a>
+      <a class="builder-link" href="pc-part-selector.html"><img src="assets/menu-builder.svg" width="28" height="24" alt="">PC Part Selector</a>
+    </div>
+    <nav class="section-nav" aria-label="Site sections">
+      <a class="menu-link" href="motherboard-cable-navigation.html" aria-current="page"><img class="nav-glyph" src="assets/menu-board.svg" width="20" height="20" alt="">Motherboard Cable Navigation</a>
+      <a class="menu-link" href="index.html#parts"><img class="nav-glyph" src="assets/menu-chip.svg" width="20" height="20" alt="">Parts</a>
+    </nav>
+  </header>
+  <main class="container board-guide" aria-label="Motherboard Cable Navigation">
+    <aside class="connector-list" id="connector-list" aria-label="Interactive motherboard areas">
+      <h2>Explore the motherboard</h2>
+      <ol>
+        <li><button type="button" data-connector="connector-details">24-Pin Power</button></li>
+        <li><button type="button" data-connector="cpu-power-details">CPU Power (8+4-pin)</button></li>
+        <li><button type="button" data-connector="cpu-socket-details">CPU Socket</button></li>
+        <li><button type="button" data-connector="ram-details">RAM Slots</button></li>
+        <li><button type="button" data-connector="gpu-details">GPU Slot</button></li>
+        <li><button type="button" data-connector="usb3-details">USB 3.2 Header</button></li>
+        <li><button type="button" data-connector="sata-details">SATA III Ports</button></li>
+        <li><button type="button" data-connector="m2-details">M.2 Slot</button></li>
+        <li><button type="button" data-connector="front-panel-details">Case Buttons &amp; LEDs</button></li>
+        <li><button type="button" data-connector="argb-details">Addressable RGB</button></li>
+        <li><button type="button" data-connector="case-fan-details">Case Fan</button></li>
+        <li><button type="button" data-connector="usb2-details">Front USB 2.0</button></li>
+        <li><button type="button" data-connector="audio-details">Front Audio</button></li>
+        <li><button type="button" data-connector="intrusion-details">Case Intrusion Sensor</button></li>
+        <li><button type="button" data-connector="spdif-details">Digital Audio Out</button></li>
+        <li><button type="button" data-connector="com-details">Serial Port</button></li>
+        <li><button type="button" data-connector="usb4-details">Thunderbolt Card Header</button></li>
+        <li><button type="button" data-connector="clrtc-details">Clear CMOS</button></li>
+        <li><button type="button" data-connector="cpu-fan-details">CPU_FAN</button></li>
+        <li><button type="button" data-connector="aio-pump-details">AIO_PUMP</button></li>
+      </ol>
+    </aside>
+    <aside class="connector-details" id="connector-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>24-Pin Power</h2>
+      <p>Connect the PSU's 24-pin ATX power cable here.</p>
+      <img src="assets/atx-24-pin-cable.svg" alt="Drawing of a 24-pin ATX power cable with two rows of twelve contacts and a retaining clip." style="display:block;width:100%;height:auto;margin:24px 0;">
+      <p>Make sure the cable's clip clicks into place over the socket latch.</p>
+    </aside>
+    <aside class="connector-details" id="cpu-power-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>CPU Power</h2>
+      <p>Connect the PSU's CPU / EPS power cable here.</p>
+      <img src="assets/cpu-power-cable.svg" alt="Drawing of 8-pin and 4-pin CPU power connectors for this motherboard's 8+4-pin sockets." style="display:block;width:100%;height:auto;margin:24px 0;">
+      <p>CPU power sockets may have 8, 12, or 16 pins depending on the motherboard. Match the cable to the sockets on your board and make sure each clip clicks into place.</p>
+    </aside>
+    <aside class="connector-details" id="cpu-socket-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>CPU Socket</h2>
+      <p>Align the small triangle on the CPU with the triangle on the motherboard socket before placing the CPU. It should sit in place without force.</p>
+      <img class="connector-illustration" src="assets/cpu-socket-alignment.svg" alt="CPU above its socket: the highlighted triangle on the CPU lines up with the highlighted triangle at the same corner of the socket, then the CPU moves straight down.">
+    </aside>
+    <aside class="connector-details" id="ram-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>RAM Slots</h2>
+      <p>Open the slot clips, line up the notch on the RAM with the slot, and press evenly until the clips lock into place.</p>
+      <img class="connector-illustration" src="assets/ram-installation.svg" alt="RAM module above a slot, with its notch aligned to the slot key and both end clips highlighted.">
+    </aside>
+    <aside class="connector-details" id="gpu-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>GPU Slot</h2>
+      <p>Insert the graphics card into the top PCIe x16 slot. Press it in evenly until the slot latch clicks into place.</p>
+      <img class="connector-illustration" src="assets/gpu-installation.svg" alt="Graphics card above the top PCIe x16 slot; its highlighted locking notch lines up with the slot's clip before the card is pressed down.">
+    </aside>
+    <aside class="connector-details" id="usb3-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>USB 3.2 Header</h2>
+      <p>Connect the case's front USB 3.0 / USB 3.2 Gen 1 cable here. Match the keyed plug to the header; do not force it.</p>
+      <img class="connector-illustration" src="assets/usb3-header.svg" alt="Front USB cable plug aligned with the keyed motherboard USB 3.2 Gen 1 header.">
+    </aside>
+    <aside class="connector-details" id="sata-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>SATA III Ports</h2>
+      <p>Connect a SATA data cable from one of these ports to a SATA drive. The drive also needs a separate SATA power cable from the PSU.</p>
+      <img class="connector-illustration" src="assets/sata-connection.svg" alt="L-shaped SATA data plug aligned with a motherboard SATA port, leading to a storage drive.">
+    </aside>
+    <aside class="connector-details" id="m2-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>M.2 Slot</h2>
+      <p>Remove the heatsink and match the SSD’s notch to the socket key. Slide the gold contacts in with the free end raised. Once seated, lower the SSD onto the mounting post and refit the heatsink.</p>
+      <img class="connector-illustration" src="assets/m2-installation.svg" alt="M.2 SSD inserted at an angle into its keyed socket, then lowered onto its mounting point under the cover.">
+    </aside>
+    <aside class="connector-details" id="front-panel-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>Case Buttons &amp; LEDs</h2>
+      <p>Match the case plugs to the pairs below. PWR SW turns the PC on, and RESET SW restarts it. Match + and − on both LED plugs. The switches work either way round.</p>
+      <img class="connector-illustration" src="assets/front-panel-guide.svg" alt="Facing the board with its bottom edge below: top row power LED (+ then −), power switch, missing pin. Bottom row drive LED (+ then −), reset switch, unused pin.">
+    </aside>
+    <aside class="connector-details" id="argb-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>Addressable RGB</h2>
+      <p>Connect a 5 V ARGB lighting cable. Align its arrow with +5V and match the blocked hole to the gap.</p>
+      <img class="connector-illustration" src="assets/argb-guide.svg" alt="ADD_GEN2_3 connection diagram for Addressable RGB.">
+    </aside>
+    <aside class="connector-details" id="case-fan-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>Case Fan</h2>
+      <p>Plug a case fan into CHA_FAN. Slide the grooves on its plug along the plastic guide. This connection supplies fan power and carries the speed signal.</p>
+      <img class="connector-illustration" src="assets/case-fan-guide.svg" alt="CHA_FAN connection diagram for Case Fan.">
+    </aside>
+    <aside class="connector-details" id="usb2-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>Front USB 2.0</h2>
+      <p>Connect the case cable marked USB. Line up its blocked hole with the missing corner pin to enable the front USB 2.0 ports.</p>
+      <img class="connector-illustration" src="assets/usb2-guide.svg" alt="USB_1415 connection diagram for Front USB 2.0.">
+    </aside>
+    <aside class="connector-details" id="audio-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>Front Audio</h2>
+      <p>Connect the case plug marked HD AUDIO to use the front headphone and microphone jacks. Match its blocked hole to the missing pin.</p>
+      <img class="connector-illustration" src="assets/audio-guide.svg" alt="F_AUDIO connection diagram for Front Audio.">
+    </aside>
+    <aside class="connector-details" id="intrusion-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>Case Intrusion Sensor</h2>
+      <p>If your case has a cover switch, connect its cable here. Opening the cover triggers the intrusion sensor.</p>
+      <img class="connector-illustration" src="assets/intrusion-guide.svg" alt="CHASSIS connection diagram for Case Intrusion Sensor.">
+    </aside>
+    <aside class="connector-details" id="spdif-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>Digital Audio Out</h2>
+      <p>Connect a compatible S/PDIF output module here to add a digital audio output.</p>
+      <img class="connector-illustration" src="assets/spdif-guide.svg" alt="SPDIF_OUT connection diagram for Digital Audio Out.">
+    </aside>
+    <aside class="connector-details" id="com-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>Serial Port</h2>
+      <p>Connect a serial-port bracket cable here. The bracket provides a serial port at the back of the case.</p>
+      <img class="connector-illustration" src="assets/com-guide.svg" alt="COM connection diagram for Serial Port.">
+    </aside>
+    <aside class="connector-details" id="usb4-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>Thunderbolt Card Header</h2>
+      <p>Connect the header cable from a compatible Thunderbolt expansion card. On this board, install the card in the PCIEX16(G4) slot.</p>
+      <img class="connector-illustration" src="assets/usb4-guide.svg" alt="TB(USB4)_HEADER connection diagram for Thunderbolt Card Header.">
+    </aside>
+    <aside class="connector-details" id="clrtc-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>Clear CMOS</h2>
+      <p>To reset BIOS settings, shut down and unplug the PC. Bridge these two pins for 5–10 seconds, then remove the bridge before reconnecting power.</p>
+      <img class="connector-illustration" src="assets/clrtc-guide.svg" alt="CLRTC connection diagram for Clear CMOS.">
+    </aside>
+    <aside class="connector-details" id="cpu-fan-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>CPU_FAN</h2>
+      <p>Connect the CPU cooler’s fan cable here. Align the grooves in the plug with the guide on the header.</p>
+      <img class="connector-illustration" src="assets/cpu-fan-guide.svg" alt="CPU cooler fan with its plug aligned to the guide on the CPU_FAN header.">
+    </aside>
+    <aside class="connector-details" id="aio-pump-details" aria-live="polite" hidden>
+      <button class="connector-back" type="button">← All areas</button>
+      <h2>AIO_PUMP</h2>
+      <p>If your liquid cooler has a motherboard pump lead, connect it here. Follow the cooler’s manual for any separate power connection.</p>
+      <img class="connector-illustration" src="assets/aio-pump-guide.svg" alt="AIO pump lead with its plug aligned to the guide on the AIO_PUMP header.">
+    </aside>
+    <div class="board-stage">
+      <img class="board-diagram" src="assets/motherboard-diagram.png"
+         alt="Front view of an ASUS B850 MAX GAMING WIFI W motherboard with its sockets, slots and cable headers.">
+      <button class="board-hotspot board-hotspot-atx" type="button" aria-label="24-Pin Power" aria-controls="connector-details" aria-expanded="false">
+        <span class="board-hotspot-label">24-Pin Power</span>
+      </button>
+      <button class="board-hotspot board-hotspot-cpu" type="button" aria-label="CPU Power (8+4-pin)" aria-controls="cpu-power-details" aria-expanded="false">
+        <span class="board-hotspot-label">CPU Power (8+4-pin)</span>
+      </button>
+      <button class="board-hotspot board-hotspot-socket" type="button" aria-label="CPU Socket" aria-controls="cpu-socket-details" aria-expanded="false">
+        <span class="board-hotspot-label">CPU Socket</span>
+      </button>
+      <button class="board-hotspot board-hotspot-ram" type="button" aria-label="RAM Slots" aria-controls="ram-details" aria-expanded="false">
+        <span class="board-hotspot-label">RAM Slots</span>
+      </button>
+      <button class="board-hotspot board-hotspot-gpu" type="button" aria-label="GPU Slot" aria-controls="gpu-details" aria-expanded="false">
+        <span class="board-hotspot-label">GPU Slot</span>
+      </button>
+      <button class="board-hotspot board-hotspot-usb3" type="button" aria-label="USB 3.2 Header" aria-controls="usb3-details" aria-expanded="false">
+        <span class="board-hotspot-label">USB 3.2 Header</span>
+      </button>
+      <button class="board-hotspot board-hotspot-sata" type="button" aria-label="SATA III Ports" aria-controls="sata-details" aria-expanded="false">
+        <span class="board-hotspot-label">SATA III Ports</span>
+      </button>
+      <button class="board-hotspot board-hotspot-m2" type="button" aria-label="M.2 Slot" aria-controls="m2-details" aria-expanded="false">
+        <span class="board-hotspot-label">M.2 Slot</span>
+      </button>
+      <button class="board-hotspot board-hotspot-front-panel" type="button" aria-label="Case Buttons &amp; LEDs" aria-controls="front-panel-details" aria-expanded="false">
+        <span class="board-hotspot-label">F_PANEL</span>
+      </button>
+      <button class="board-hotspot board-hotspot-argb" type="button" aria-label="Addressable RGB" aria-controls="argb-details" aria-expanded="false">
+        <span class="board-hotspot-label">ADD_GEN2_3</span>
+      </button>
+      <button class="board-hotspot board-hotspot-case-fan" type="button" aria-label="Case Fan" aria-controls="case-fan-details" aria-expanded="false">
+        <span class="board-hotspot-label">CHA_FAN</span>
+      </button>
+      <button class="board-hotspot board-hotspot-usb2" type="button" aria-label="Front USB 2.0" aria-controls="usb2-details" aria-expanded="false">
+        <span class="board-hotspot-label">USB_1415</span>
+      </button>
+      <button class="board-hotspot board-hotspot-audio" type="button" aria-label="Front Audio" aria-controls="audio-details" aria-expanded="false">
+        <span class="board-hotspot-label">F_AUDIO</span>
+      </button>
+      <button class="board-hotspot board-hotspot-intrusion" type="button" aria-label="Case Intrusion Sensor" aria-controls="intrusion-details" aria-expanded="false">
+        <span class="board-hotspot-label">CHASSIS</span>
+      </button>
+      <button class="board-hotspot board-hotspot-spdif" type="button" aria-label="Digital Audio Out" aria-controls="spdif-details" aria-expanded="false">
+        <span class="board-hotspot-label">SPDIF_OUT</span>
+      </button>
+      <button class="board-hotspot board-hotspot-com" type="button" aria-label="Serial Port" aria-controls="com-details" aria-expanded="false">
+        <span class="board-hotspot-label">COM</span>
+      </button>
+      <button class="board-hotspot board-hotspot-usb4" type="button" aria-label="Thunderbolt Card Header" aria-controls="usb4-details" aria-expanded="false">
+        <span class="board-hotspot-label">TB(USB4)_HEADER</span>
+      </button>
+      <button class="board-hotspot board-hotspot-clrtc" type="button" aria-label="Clear CMOS" aria-controls="clrtc-details" aria-expanded="false">
+        <span class="board-hotspot-label">CLRTC</span>
+      </button>
+      <button class="board-hotspot board-hotspot-cpu-fan" type="button" aria-label="CPU_FAN" aria-controls="cpu-fan-details" aria-expanded="false">
+        <span class="board-hotspot-label">CPU_FAN</span>
+      </button>
+      <button class="board-hotspot board-hotspot-aio-pump" type="button" aria-label="AIO_PUMP" aria-controls="aio-pump-details" aria-expanded="false">
+        <span class="board-hotspot-label">AIO_PUMP</span>
+      </button>
+    </div>
+  </main>
+</body>
+</html>

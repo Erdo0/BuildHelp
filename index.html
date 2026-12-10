@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn PC components and plan your first computer build with BuildHelp.">
+  <title>BuildHelp | Start your PC build</title>
+  <link rel="icon" href="fan.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-main">
+      <a class="home-logo" href="index.html" aria-label="BuildHelp home" aria-current="page">
+        <img src="fan.svg" alt=""><span>Build<strong>Help</strong></span>
+      </a>
+      <a class="builder-link" href="pc-part-selector.html"><img src="assets/menu-builder.svg" width="28" height="24" alt="">PC Part Selector</a>
+    </div>
+    <nav class="section-nav" aria-label="Site sections">
+      <a class="menu-link" href="motherboard-cable-navigation.html"><img class="nav-glyph" src="assets/menu-board.svg" width="20" height="20" alt="">Motherboard Cable Navigation</a>
+      <a class="menu-link" href="#parts"><img class="nav-glyph" src="assets/menu-chip.svg" width="20" height="20" alt="">Parts</a>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="tier-grid">
+      <section class="tier cpu-tier">
+        <div class="cpu-tier-header">
+          <h2 class="tier-heading">
+            <img src="assets/brands/intel-core.png" alt="Intel Core" width="32" height="32">
+            <span class="ryzen-badge"><img src="assets/brands/amd-ryzen.png" alt="AMD Ryzen" width="32" height="22"></span>
+            <span>CPU Tierlist</span>
+          </h2>
+          <a class="cpu-source" href="https://www.tomshardware.com/reviews/cpu-hierarchy,4312.html">Tom’s Hardware</a>
+        </div>
+        <p class="cpu-metric" id="cpu-metric">1080p Gaming · RTX 5090 · Fastest = %100</p>
+        <ol tabindex="0" class="tier-list" aria-labelledby="cpu-metric">
+          <li><strong>AMD Ryzen 7 9850X3D</strong><span>100%</span></li>
+          <li><strong>AMD Ryzen 7 9800X3D</strong><span>97%</span></li>
+          <li><strong>AMD Ryzen 9 9950X3D</strong><span>95.7%</span></li>
+          <li><strong>AMD Ryzen 9 9900X3D</strong><span>86.9%</span></li>
+          <li><strong>AMD Ryzen 7 7800X3D</strong><span>85.6%</span></li>
+          <li><strong>AMD Ryzen 9 7950X3D</strong><span>83.9%</span></li>
+          <li><strong>AMD Ryzen 5 7600X3D</strong><span>80.6%</span></li>
+          <li><strong>Intel Core i9-14900K</strong><span>78.2%</span></li>
+          <li><strong>Intel Core Ultra 7 270K Plus</strong><span>77.5%</span></li>
+        </ol>
+      </section>
+      <section class="tier gpu-tier">
+        <div class="gpu-tier-header">
+          <h2 class="tier-heading">
+            <img src="assets/brands/nvidia-geforce.png" alt="NVIDIA GeForce RTX" width="32" height="32">
+            <img src="assets/brands/amd-radeon.png" alt="AMD Radeon" width="36" height="32">
+            <img src="assets/brands/intel-arc.png" alt="Intel Arc" width="32" height="32">
+            <span>GPU Tierlist</span>
+          </h2>
+          <a class="gpu-source" href="https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html#section-gpu-benchmarks-individual-game-charts">Tom’s Hardware</a>
+        </div>
+        <p class="gpu-metric" id="gpu-metric">Selected GPUs · 1440p Ultra · Rasterization</p>
+        <ol tabindex="0" class="tier-list" aria-labelledby="gpu-metric">
+          <li><strong>GeForce RTX 5090</strong><span>167.3 FPS</span></li>
+          <li><strong>GeForce RTX 5080</strong><span>128.3 FPS</span></li>
+          <li><strong>GeForce RTX 5070 Ti</strong><span>116.8 FPS</span></li>
+          <li><strong>Radeon RX 9070 XT</strong><span>116.5 FPS</span></li>
+          <li><strong>Radeon RX 9070</strong><span>104.0 FPS</span></li>
+          <li><strong>GeForce RTX 5060 Ti 16GB</strong><span>73.4 FPS</span></li>
+          <li><strong>Radeon RX 9060 XT 16GB</strong><span>67.3 FPS</span></li>
+          <li><strong>Arc B580</strong><span>50.7 FPS</span></li>
+          <li><strong>Arc B570</strong><span>44.3 FPS</span></li>
+        </ol>
+      </section>
+    </div>
+    <section id="parts" tabindex="-1" class="parts" aria-label="PC components">
+      <a class="part" href="components.html#cpu">
+        <svg class="part-photo" viewBox="42 39 328 395" aria-hidden="true">
+          <defs>
+            <clipPath id="outline-cpu">
+              <path d="M47 44H151Q158 53 165 44H246Q251 53 259 44H365V426H267Q258 416 251 426H164Q157 417 149 426H47Z"/>
+            </clipPath>
+          </defs>
+          <image href="assets/parts/cpu.png" width="422" height="473" clip-path="url(#outline-cpu)"/>
+        </svg>
+        <span>CPU</span>
+      </a>
+      <a class="part" href="components.html#gpu">
+        <svg class="part-photo" viewBox="85 126 570 258" aria-hidden="true">
+          <defs>
+            <clipPath id="outline-gpu">
+              <path d="M98 142 111 132H228L232 135H242L246 132H504L507 135H518L521 132H642L650 142V264L641 278L651 285V327L640 338H330L327 345H317V352H305V341H278V351H217V345H211V351H144V341H120V347H115L112 376L106 378V354L103 379H104V341L98 332V200L90 196H98Z"/>
+            </clipPath>
+          </defs>
+          <image href="assets/parts/gpu.png" width="740" height="494" clip-path="url(#outline-gpu)"/>
+        </svg>
+        <span>GPU</span>
+      </a>
+      <a class="part" href="components.html#ram">
+        <svg class="part-photo" viewBox="0 0 1500 747" aria-hidden="true">
+          <defs>
+            <clipPath id="outline-ram">
+              <path d="M2 353 141 274 170 265 174 256 187 257 285 230 994 47 1062 31 1348 2 1355 9 1366 53 1356 57 1345 117 1366 114 1383 210 1374 214 1378 253 1394 251 1412 325 1495 342 1498 357 1497 400 1479 405 1445 450 1469 453 1472 550 1462 553 1460 599 1474 601 1474 696 1462 697 1460 739 1097 740 1062 735 972 735 969 740 608 741 605 744 125 743 121 705 107 703 104 605 117 602 114 559 101 556 92 470 123 470 79 432 32 399 10 423 1 385Z"/>
+            </clipPath>
+          </defs>
+          <image href="assets/parts/ram.png" width="1500" height="747" clip-path="url(#outline-ram)"/>
+        </svg>
+        <span>RAM</span>
+      </a>
+      <a class="part" href="components.html#motherboard">
+        <svg class="part-photo" viewBox="47 6 352 433" aria-hidden="true">
+          <defs>
+            <clipPath id="outline-motherboard">
+              <path d="M56 10H68L89 33 89 27H115V16H166V23H190V28L194 25H266L276 37H287L299 32H386L393 35V76L388 81 393 87V237H389V269L394 272V283L397 285V326L391 327V336L396 337V434H71V315L70 310 70 268 65 266 65 244 56 242 56 208 50 206 50 200 56 198Z"/>
+            </clipPath>
+          </defs>
+          <image id="motherboard-cutout" href="assets/parts/motherboard.png" width="447" height="447" clip-path="url(#outline-motherboard)"/>
+        </svg>
+        <span>Motherboard</span>
+      </a>
+      <a class="part" href="components.html#storage">
+        <svg class="part-photo" viewBox="43 177 609 169" aria-hidden="true">
+          <defs>
+            <clipPath id="outline-ssd">
+              <path d="M47 184Q49 179 55 179H166L170 183H188L193 180H614L619 187H633L635 191H648V301H633V310H648V333H623L619 341H178L170 343H48V279Q64 277 65 261Q65 244 48 243Z"/>
+            </clipPath>
+          </defs>
+          <image href="assets/parts/ssd.png" width="697" height="523" clip-path="url(#outline-ssd)"/>
+        </svg>
+        <span>SSD</span>
+      </a>
+      <a class="part" href="components.html#psu">
+        <svg class="part-photo" viewBox="75 25 772 610" aria-hidden="true">
+          <defs>
+            <clipPath id="outline-psu">
+              <path d="M79 138 517 27 845 166 785 387 370 632 116 364Z"/>
+            </clipPath>
+          </defs>
+          <image href="assets/parts/psu.png" width="920" height="650" clip-path="url(#outline-psu)"/>
+        </svg>
+        <span>PSU</span>
+      </a>
+      <a class="part" href="components.html#case">
+        <svg class="part-photo" viewBox="211 103 1079 1296" aria-hidden="true">
+          <defs>
+            <clipPath id="outline-case">
+              <path d="M222 189 871 107 1284 151 1284 1269 1282 1276 1277 1305 1177 1312 1162 1294 904 1357 898 1394 865 1395 228 1236 222 1220 221 1177 216 1174 217 1136 221 1132 222 272 217 266 217 251 222 247Z"/>
+            </clipPath>
+          </defs>
+          <image href="assets/parts/case.png" width="1500" height="1500" clip-path="url(#outline-case)"/>
+        </svg>
+        <span>Case</span>
+      </a>
+    </section>
+    <a class="cable-promo" href="motherboard-cable-navigation.html">
+      <h2>No more Confusion, <strong>Motherboard Navigation.</strong></h2>
+    </a>
+  </main>
+</body>
+</html>
