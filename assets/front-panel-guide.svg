@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" role="img" aria-label="F_PANEL connection guide">
+  <rect width="400" height="224" rx="12" fill="#1a252f"/>
+  <text x="200" y="29" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="18" font-weight="600">F_PANEL</text>
+  <text x="200" y="54" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="14" font-weight="600">POWER LED AND POWER BUTTON</text>
+  <rect x="39" y="66" width="122" height="43" rx="4" fill="#293e4c" stroke="#58dbbf" stroke-width="2"/>
+  <text x="100" y="82" text-anchor="middle" fill="#58dbbf" font-family="Arial, sans-serif" font-size="13" font-weight="600">PWR LED</text>
+  <circle cx="79" cy="96" r="4" fill="#e7c785"/>
+  <circle cx="120" cy="96" r="4" fill="#e7c785"/>
+  <text x="64" y="101" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="15" font-weight="600">+</text>
+  <text x="136" y="101" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="15" font-weight="600">−</text>
+  <rect x="169" y="66" width="122" height="43" rx="4" fill="#293e4c" stroke="#78c2ef" stroke-width="2"/>
+  <text x="230" y="82" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="13" font-weight="600">PWR SW</text>
+  <circle cx="209" cy="96" r="4" fill="#e7c785"/>
+  <circle cx="250" cy="96" r="4" fill="#e7c785"/>
+  <text x="333" y="95" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="13" font-weight="600">No pin</text>
+  <rect x="39" y="117" width="122" height="43" rx="4" fill="#293e4c" stroke="#58dbbf" stroke-width="2"/>
+  <text x="100" y="133" text-anchor="middle" fill="#58dbbf" font-family="Arial, sans-serif" font-size="13" font-weight="600">HDD LED</text>
+  <circle cx="79" cy="147" r="4" fill="#e7c785"/>
+  <circle cx="120" cy="147" r="4" fill="#e7c785"/>
+  <text x="64" y="152" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="15" font-weight="600">+</text>
+  <text x="136" y="152" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="15" font-weight="600">−</text>
+  <rect x="169" y="117" width="122" height="43" rx="4" fill="#293e4c" stroke="#78c2ef" stroke-width="2"/>
+  <text x="230" y="133" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="13" font-weight="600">RESET SW</text>
+  <circle cx="209" cy="147" r="4" fill="#e7c785"/>
+  <circle cx="250" cy="147" r="4" fill="#e7c785"/>
+  <circle cx="333" cy="144" r="4" fill="#e7c785"/>
+  <text x="333" y="163" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="12" font-weight="600">Unused</text>
+  <path d="M34 184h332" fill="none" stroke="#718392" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="207" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="16" font-weight="600">Bottom edge of motherboard</text>
+</svg>

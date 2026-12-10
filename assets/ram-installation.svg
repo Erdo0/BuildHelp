@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img" aria-labelledby="title desc">
+  <title id="title">Install RAM in its slot</title>
+  <desc id="desc">The notch in a memory module lines up with the key in the slot. Arrows point downward and turquoise marks show the retaining clips.</desc>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="4.5" refY="7" orient="auto"><path d="M1 1 4.5 7 8 1" fill="none" stroke="#5dade2" stroke-width="2"/></marker></defs>
+  <rect width="420" height="280" rx="14" fill="#1a252f"/>
+  <text x="210" y="29" text-anchor="middle" fill="#ecf0f1" font-family="Arial,sans-serif" font-size="17" font-weight="700">RAM MODULE</text>
+  <path d="M53 43h314v84H225v-14h-20v14H53z" fill="#344958" stroke="#9aabb6" stroke-width="3"/>
+  <rect x="69" y="58" width="70" height="47" rx="3" fill="#243440"/><rect x="149" y="58" width="49" height="47" rx="3" fill="#243440"/>
+  <rect x="232" y="58" width="52" height="47" rx="3" fill="#243440"/><rect x="294" y="58" width="57" height="47" rx="3" fill="#243440"/>
+  <path d="M67 127h137m22 0h128" stroke="#d6b777" stroke-width="7" stroke-dasharray="5 3"/>
+  <path d="M210 137v45m-108-39v39m216-39v39" stroke="#5dade2" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="210" y="166" text-anchor="middle" fill="#1abc9c" font-family="Arial,sans-serif" font-size="15" font-weight="700">NOTCH</text>
+  <rect x="51" y="205" width="318" height="27" rx="5" fill="#344958" stroke="#9aabb6" stroke-width="3"/>
+  <path d="M65 213h140v8h10v-8h140" fill="none" stroke="#111b24" stroke-width="6"/>
+  <path d="M43 203v32h15v-24m319-8v32h-15v-24" fill="none" stroke="#1abc9c" stroke-width="4"/>
+  <text x="210" y="261" text-anchor="middle" fill="#ecf0f1" font-family="Arial,sans-serif" font-size="15">Open clips → align notch → press until locked</text>
+</svg>

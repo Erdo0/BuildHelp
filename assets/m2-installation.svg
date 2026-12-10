@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 324" role="img" aria-labelledby="title desc">
+  <title id="title">Installing an M.2 SSD</title>
+  <desc id="desc">With its free end raised, the drive slides contacts-first into the socket on the right. Once seated, the free end pivots down onto the mounting post.</desc>
+  <defs>
+    <!-- Local origin is the tip of the gold contacts; rotate about this point. -->
+    <g id="drive">
+      <path d="M-209 0h183l8-14h-184l-3 5q9 1 5 5t-9 1z" fill="#386359" stroke="#96c5af"/>
+      <path d="M-209 0h183v3h-183z" fill="#23483e"/>
+      <g fill="#263238" stroke="#74817e">
+        <path d="M-181-4h34l4-8h-34z"/><path d="M-135-4h32l4-8h-32z"/>
+        <path d="M-96-4h49l4-8h-49z"/>
+      </g>
+      <path d="M-26 0h22l2-4h-10l1-2h10l4-8h-21z" fill="#e5bc75"/>
+      <path d="M-24-2h19m-15-6H0m-18-3H1" stroke="#97713b" stroke-width="1.4"/>
+    </g>
+    <g id="base">
+      <path d="M40 15h317l14-12H54z" fill="#405563"/>
+      <path d="M40 15h317v5H40z" fill="#283c49"/>
+      <path d="M88 3h13v12H88z" fill="#9a9f9b"/>
+      <ellipse cx="94" cy="3" rx="8" ry="3" fill="#c4b896"/>
+      <path d="M300-8h32l9-9h-32z" fill="#81909a"/>
+      <path d="M300-8h32v20h-32z" fill="#4a5963"/>
+      <path d="M332-8l9-9v20l-9 9z" fill="#33434c"/>
+      <path d="M300-2h15" stroke="#151e24" stroke-width="5"/>
+    </g>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0l9 5-9 5z" fill="#56d6ba"/></marker>
+  </defs>
+  <rect width="420" height="324" rx="12" fill="#1a252f"/>
+  <g fill="#ecf0f1" font-family="Arial,sans-serif" font-size="17" font-weight="bold">
+    <text x="19" y="29">1. Slide the contacts into the socket</text>
+    <text x="19" y="194">2. Lower the free end onto the post</text>
+  </g>
+  <use href="#base" transform="translate(0 129)"/>
+  <use href="#drive" transform="translate(278 118) rotate(23)"/>
+  <g fill="none" stroke="#56d6ba" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M273 105l23 10"/>
+  </g>
+  <path d="M18 165h384" stroke="#435462"/>
+  <use href="#base" transform="translate(0 284)"/>
+  <path d="M107 202l193 82" stroke="#8ea9b8" stroke-width="3" stroke-dasharray="5 5"/>
+  <path d="M106 215q-11 25-12 51" fill="none" stroke="#56d6ba" stroke-width="3" marker-end="url(#arrow)"/>
+  <use href="#drive" transform="translate(303 284)"/>
+</svg>

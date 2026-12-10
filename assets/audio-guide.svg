@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" role="img" aria-label="F_AUDIO connection guide">
+  <rect width="400" height="224" rx="12" fill="#1a252f"/>
+  <text x="200" y="29" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="18" font-weight="600">F_AUDIO</text>
+  <text x="200" y="54" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="16" font-weight="600">Case HD AUDIO plug</text>
+  <rect x="144" y="63" width="112" height="32" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <circle cx="164" cy="73" r="4" fill="#101b23"/>
+  <circle cx="182" cy="73" r="4" fill="#101b23"/>
+  <circle cx="200" cy="73" r="4" fill="#101b23"/>
+  <circle cx="236" cy="73" r="4" fill="#101b23"/>
+  <circle cx="164" cy="85" r="4" fill="#101b23"/>
+  <circle cx="182" cy="85" r="4" fill="#101b23"/>
+  <circle cx="200" cy="85" r="4" fill="#101b23"/>
+  <circle cx="218" cy="85" r="4" fill="#101b23"/>
+  <circle cx="236" cy="85" r="4" fill="#101b23"/>
+  <path d="M200 97v23m-7-7 7 7 7-7" fill="none" stroke="#78c2ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="144" y="137" width="112" height="46" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <circle cx="164" cy="153" r="4" fill="#e7c785"/>
+  <circle cx="182" cy="153" r="4" fill="#e7c785"/>
+  <circle cx="200" cy="153" r="4" fill="#e7c785"/>
+  <circle cx="236" cy="153" r="4" fill="#e7c785"/>
+  <circle cx="164" cy="171" r="4" fill="#e7c785"/>
+  <circle cx="182" cy="171" r="4" fill="#e7c785"/>
+  <circle cx="200" cy="171" r="4" fill="#e7c785"/>
+  <circle cx="218" cy="171" r="4" fill="#e7c785"/>
+  <circle cx="236" cy="171" r="4" fill="#e7c785"/>
+  <text x="200" y="207" text-anchor="middle" fill="#58dbbf" font-family="Arial, sans-serif" font-size="16" font-weight="600">Match the blocked hole to the key</text>
+</svg>

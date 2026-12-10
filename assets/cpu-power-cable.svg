@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 275" fill="none">
+  <title>CPU / EPS 8+4-pin power cables</title>
+  <desc>Simplified drawing of an 8-pin CPU power connector beside an additional 4-pin CPU power connector.</desc>
+  <path d="M139 18 C139 90 113 90 113 150" stroke="#637584" stroke-width="9"/>
+  <path d="M152 18 C152 90 133 90 133 150" stroke="#637584" stroke-width="9"/>
+  <path d="M165 18 C165 90 153 90 153 150" stroke="#637584" stroke-width="9"/>
+  <path d="M178 18 C178 90 173 90 173 150" stroke="#637584" stroke-width="9"/>
+  <path d="M191 18 C191 90 193 90 193 150" stroke="#637584" stroke-width="9"/>
+  <path d="M204 18 C204 90 213 90 213 150" stroke="#637584" stroke-width="9"/>
+  <path d="M217 18 C217 90 233 90 233 150" stroke="#637584" stroke-width="9"/>
+  <path d="M230 18 C230 90 253 90 253 150" stroke="#637584" stroke-width="9"/>
+  <path d="M275 18 C275 90 300 90 300 150" stroke="#637584" stroke-width="9"/>
+  <path d="M288 18 C288 90 337 90 337 150" stroke="#637584" stroke-width="9"/>
+  <path d="M93 153 104 135H265L277 153V233H93Z" fill="#344958" stroke="#9aabb6" stroke-width="2"/>
+  <rect x="93" y="153" width="184" height="80" rx="5" fill="#243440" stroke="#9aabb6" stroke-width="2"/>
+  <rect x="105" y="162" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/><rect x="115" y="170" width="7" height="9" rx="1" fill="#b4bcc3"/>
+  <rect x="147" y="162" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/><rect x="157" y="170" width="7" height="9" rx="1" fill="#b4bcc3"/>
+  <rect x="189" y="162" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/><rect x="199" y="170" width="7" height="9" rx="1" fill="#b4bcc3"/>
+  <rect x="231" y="162" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/><rect x="241" y="170" width="7" height="9" rx="1" fill="#b4bcc3"/>
+  <rect x="105" y="197" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/><rect x="115" y="205" width="7" height="9" rx="1" fill="#b4bcc3"/>
+  <rect x="147" y="197" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/><rect x="157" y="205" width="7" height="9" rx="1" fill="#b4bcc3"/>
+  <rect x="189" y="197" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/><rect x="199" y="205" width="7" height="9" rx="1" fill="#b4bcc3"/>
+  <rect x="231" y="197" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/><rect x="241" y="205" width="7" height="9" rx="1" fill="#b4bcc3"/>
+  <rect x="284" y="153" width="75" height="80" rx="5" fill="#243440" stroke="#9aabb6" stroke-width="2"/>
+  <rect x="290" y="162" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/>
+  <rect x="326" y="162" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/>
+  <rect x="290" y="197" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/>
+  <rect x="326" y="197" width="27" height="25" rx="3" fill="#111b24" stroke="#9aabb6" stroke-width="1.5"/>
+  <path d="M185 154V233" stroke="#1abc9c" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M157 152V124H213V152H201V138H169V152Z" fill="#465d6d" stroke="#1abc9c" stroke-width="2.5"/>
+  <path d="M213 126 254 103H306" stroke="#1abc9c" stroke-width="1.5"/>
+  <text x="266" y="95" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="15">Clip</text>
+  <text x="225" y="260" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="16">CPU / EPS · 8 + 4 pins</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" role="img" aria-label="ADD_GEN2_3 connection guide">
+  <rect width="400" height="224" rx="12" fill="#1a252f"/>
+  <text x="200" y="29" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="18" font-weight="600">ADD_GEN2_3</text>
+  <rect x="137" y="49" width="126" height="37" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <circle cx="158" cy="68" r="7" fill="#101b23"/>
+  <circle cx="185" cy="68" r="7" fill="#101b23"/>
+  <circle cx="239" cy="68" r="7" fill="#101b23"/>
+  <text x="158" y="47" text-anchor="middle" fill="#58dbbf" font-family="Arial, sans-serif" font-size="14" font-weight="600">▼</text>
+  <path d="M200 97v23m-7-7 7 7 7-7" fill="none" stroke="#78c2ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="137" y="131" width="126" height="39" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <circle cx="158" cy="151" r="4" fill="#e7c785"/>
+  <circle cx="185" cy="151" r="4" fill="#e7c785"/>
+  <circle cx="239" cy="151" r="4" fill="#e7c785"/>
+  <text x="157" y="192" text-anchor="middle" fill="#58dbbf" font-family="Arial, sans-serif" font-size="13" font-weight="600">+5V</text>
+  <text x="186" y="209" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="13" font-weight="600">Data</text>
+  <text x="213" y="192" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="13" font-weight="600">Gap</text>
+  <text x="243" y="209" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="13" font-weight="600">GND</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 325" role="img" aria-labelledby="title desc">
+  <title id="title">Align the CPU and socket triangles</title>
+  <desc id="desc">A CPU sits above its socket. Turquoise triangles mark the same top-left corner on both parts, and a downward arrow shows where the CPU goes.</desc>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="4.5" refY="7" orient="auto"><path d="M1 1 4.5 7 8 1" fill="none" stroke="#5dade2" stroke-width="2"/></marker></defs>
+  <rect width="420" height="325" rx="14" fill="#1a252f"/>
+  <text x="210" y="27" text-anchor="middle" fill="#ecf0f1" font-family="Arial,sans-serif" font-size="17" font-weight="700">CPU</text>
+  <rect x="135" y="37" width="150" height="104" rx="8" fill="#a6afb5" stroke="#ecf0f1" stroke-width="3"/>
+  <rect x="147" y="49" width="126" height="80" rx="5" fill="#c9d0d4" stroke="#718392" stroke-width="2"/>
+  <path d="M151 54h22l-22 22z" fill="#1abc9c" stroke="#103b35" stroke-width="2"/>
+  <text x="210" y="98" text-anchor="middle" fill="#2c3e50" font-family="Arial,sans-serif" font-size="17" font-weight="700">CPU</text>
+  <path d="M210 150v34" stroke="#5dade2" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="210" y="211" text-anchor="middle" fill="#ecf0f1" font-family="Arial,sans-serif" font-size="17" font-weight="700">SOCKET</text>
+  <rect x="127" y="220" width="166" height="91" rx="8" fill="#344958" stroke="#9aabb6" stroke-width="3"/>
+  <rect x="139" y="232" width="142" height="67" rx="4" fill="#536977" stroke="#b9c6ce" stroke-width="2"/>
+  <path d="M151 237h22l-22 22z" fill="#1abc9c" stroke="#103b35" stroke-width="2"/>
+  <path d="M151 77v158" stroke="#1abc9c" stroke-width="2" stroke-dasharray="5 6"/>
+  <text x="22" y="177" fill="#1abc9c" font-family="Arial,sans-serif" font-size="15" font-weight="700">MATCH THE TRIANGLES</text>
+</svg>

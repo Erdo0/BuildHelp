@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" role="img" aria-label="COM connection guide">
+  <rect width="400" height="224" rx="12" fill="#1a252f"/>
+  <text x="200" y="29" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="18" font-weight="600">COM</text>
+  <rect x="44" y="73" width="152" height="74" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <path d="M61 89h118l-10 39H71z" fill="none" stroke="#58dbbf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="83" cy="100" r="3" fill="#e7c785"/>
+  <circle cx="100" cy="100" r="3" fill="#e7c785"/>
+  <circle cx="117" cy="100" r="3" fill="#e7c785"/>
+  <circle cx="134" cy="100" r="3" fill="#e7c785"/>
+  <circle cx="151" cy="100" r="3" fill="#e7c785"/>
+  <circle cx="90" cy="116" r="3" fill="#e7c785"/>
+  <circle cx="107" cy="116" r="3" fill="#e7c785"/>
+  <circle cx="124" cy="116" r="3" fill="#e7c785"/>
+  <circle cx="141" cy="116" r="3" fill="#e7c785"/>
+  <path d="M197 108h55q12 0 12 12v12h20" fill="none" stroke="#78c2ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="284" y="114" width="65" height="36" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <text x="121" y="184" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="16" font-weight="600">Serial bracket</text>
+  <text x="312" y="184" text-anchor="middle" fill="#58dbbf" font-family="Arial, sans-serif" font-size="16" font-weight="600">COM cable</text>
+</svg>

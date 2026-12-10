@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img" aria-labelledby="title desc">
+  <title id="title">Front USB 3.2 cable and header</title>
+  <desc id="desc">A keyed case USB plug moves toward the matching motherboard header. The missing pin marks its orientation.</desc>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="4.5" refY="7" orient="auto"><path d="M1 1 4.5 7 8 1" fill="none" stroke="#5dade2" stroke-width="2"/></marker></defs>
+  <rect width="420" height="280" rx="14" fill="#1a252f"/>
+  <text x="210" y="28" text-anchor="middle" fill="#ecf0f1" font-family="Arial,sans-serif" font-size="17" font-weight="700">CASE FRONT USB CABLE</text>
+  <path d="M210 40v23" stroke="#718392" stroke-width="15"/>
+  <rect x="91" y="64" width="238" height="65" rx="7" fill="#344958" stroke="#9aabb6" stroke-width="3"/>
+  <rect x="106" y="75" width="208" height="43" rx="3" fill="#111b24" stroke="#5dade2" stroke-width="2"/>
+  <path d="M294 75v12h20" fill="none" stroke="#1abc9c" stroke-width="4"/>
+  <text x="210" y="103" text-anchor="middle" fill="#ecf0f1" font-family="Arial,sans-serif" font-size="15">KEYED PLUG</text>
+  <path d="M210 139v39" stroke="#5dade2" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="210" y="202" text-anchor="middle" fill="#ecf0f1" font-family="Arial,sans-serif" font-size="16" font-weight="700">USB 3.2 GEN 1 HEADER</text>
+  <rect x="80" y="215" width="260" height="45" rx="5" fill="#344958" stroke="#9aabb6" stroke-width="3"/>
+  <path d="M94 227h232v21H94z" fill="#111b24"/>
+  <g fill="#d6b777"><circle cx="112" cy="231" r="3"/><circle cx="134" cy="231" r="3"/><circle cx="156" cy="231" r="3"/><circle cx="178" cy="231" r="3"/><circle cx="200" cy="231" r="3"/><circle cx="222" cy="231" r="3"/><circle cx="244" cy="231" r="3"/><circle cx="266" cy="231" r="3"/><circle cx="288" cy="231" r="3"/><circle cx="310" cy="231" r="3"/><circle cx="112" cy="244" r="3"/><circle cx="134" cy="244" r="3"/><circle cx="156" cy="244" r="3"/><circle cx="178" cy="244" r="3"/><circle cx="200" cy="244" r="3"/><circle cx="222" cy="244" r="3"/><circle cx="244" cy="244" r="3"/><circle cx="266" cy="244" r="3"/><circle cx="288" cy="244" r="3"/></g>
+  <circle cx="310" cy="244" r="6" fill="none" stroke="#1abc9c" stroke-width="2"/>
+  <text x="356" y="246" fill="#1abc9c" font-family="Arial,sans-serif" font-size="13" font-weight="700">KEY</text>
+</svg>

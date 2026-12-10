@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" role="img" aria-label="CHA_FAN connection guide">
+  <rect width="400" height="224" rx="12" fill="#1a252f"/>
+  <text x="200" y="29" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="18" font-weight="600">CHA_FAN</text>
+  <rect x="145" y="56" width="110" height="36" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <path d="M158 56v-9h14v9m52 0v-9h14v9" fill="none" stroke="#58dbbf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="164" cy="75" r="6" fill="#111b24"/>
+  <circle cx="188" cy="75" r="6" fill="#111b24"/>
+  <circle cx="212" cy="75" r="6" fill="#111b24"/>
+  <circle cx="236" cy="75" r="6" fill="#111b24"/>
+  <path d="M200 97v23m-7-7 7 7 7-7" fill="none" stroke="#78c2ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="145" y="141" width="110" height="40" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <path d="M157 142v-11h80v11" fill="none" stroke="#58dbbf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="173" cy="153" r="4" fill="#e7c785"/>
+  <circle cx="191" cy="153" r="4" fill="#e7c785"/>
+  <circle cx="209" cy="153" r="4" fill="#e7c785"/>
+  <circle cx="227" cy="153" r="4" fill="#e7c785"/>
+  <text x="200" y="207" text-anchor="middle" fill="#58dbbf" font-family="Arial, sans-serif" font-size="16" font-weight="600">Match the guide rails</text>
+</svg>

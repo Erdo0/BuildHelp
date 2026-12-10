@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" role="img" aria-labelledby="title desc">
+  <title id="title">SATA data cable connection</title>
+  <desc id="desc">The L-shaped SATA data plug lines up with the motherboard port. The cable leads to a SATA storage drive.</desc>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="4.5" refY="7" orient="auto"><path d="M1 1 4.5 7 8 1" fill="none" stroke="#5dade2" stroke-width="2"/></marker></defs>
+  <rect width="420" height="260" rx="14" fill="#1a252f"/>
+  <text x="210" y="28" text-anchor="middle" fill="#ecf0f1" font-family="Arial,sans-serif" font-size="17" font-weight="700">SATA DATA CABLE</text>
+  <path d="M210 35v45" stroke="#637584" stroke-width="12"/>
+  <rect x="150" y="79" width="120" height="62" rx="5" fill="#344958" stroke="#9aabb6" stroke-width="3"/>
+  <path d="M169 96h72v20h-55v8h-17z" fill="#111b24" stroke="#1abc9c" stroke-width="3"/>
+  <text x="210" y="157" text-anchor="middle" fill="#1abc9c" font-family="Arial,sans-serif" font-size="14" font-weight="700">L-SHAPED KEY</text>
+  <path d="M210 165v27" stroke="#5dade2" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="128" y="207" width="164" height="39" rx="5" fill="#344958" stroke="#9aabb6" stroke-width="3"/>
+  <path d="M149 216h122v19H166v-8h-17z" fill="#111b24" stroke="#d6b777" stroke-width="2"/>
+  <text x="210" y="201" text-anchor="middle" fill="#ecf0f1" font-family="Arial,sans-serif" font-size="14" font-weight="700">MOTHERBOARD SATA PORT</text>
+</svg>

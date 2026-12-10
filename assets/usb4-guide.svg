@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" role="img" aria-label="TB(USB4)_HEADER connection guide">
+  <rect width="400" height="224" rx="12" fill="#1a252f"/>
+  <text x="200" y="29" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="18" font-weight="600">TB(USB4)_HEADER</text>
+  <rect x="47" y="82" width="137" height="77" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <path d="M49 75v93" fill="none" stroke="#58dbbf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M69 162h83" fill="none" stroke="#e7c785" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="78" y="101" width="38" height="30" rx="4" fill="#15232d" stroke="#718392" stroke-width="2"/>
+  <path d="M185 103h34q13 0 13 13v13h28" fill="none" stroke="#78c2ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="260" y="113" width="82" height="35" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <text x="116" y="194" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="16" font-weight="600">Add-on card</text>
+  <text x="301" y="194" text-anchor="middle" fill="#58dbbf" font-family="Arial, sans-serif" font-size="16" font-weight="600">Header cable</text>
+</svg>

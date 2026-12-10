@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" role="img" aria-label="SPDIF_OUT connection guide">
+  <rect width="400" height="224" rx="12" fill="#1a252f"/>
+  <text x="200" y="29" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="18" font-weight="600">SPDIF_OUT</text>
+  <rect x="70" y="66" width="80" height="84" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <rect x="90" y="92" width="40" height="32" rx="4" fill="#101b23" stroke="#58dbbf" stroke-width="2"/>
+  <path d="M151 103h66q12 0 12 15v10h38" fill="none" stroke="#78c2ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="267" y="113" width="65" height="30" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <text x="110" y="183" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="16" font-weight="600">Digital output</text>
+  <text x="297" y="183" text-anchor="middle" fill="#58dbbf" font-family="Arial, sans-serif" font-size="16" font-weight="600">Module cable</text>
+</svg>

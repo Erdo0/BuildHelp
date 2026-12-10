@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" role="img" aria-label="CHASSIS connection guide">
+  <rect width="400" height="224" rx="12" fill="#1a252f"/>
+  <text x="200" y="29" text-anchor="middle" fill="#78c2ef" font-family="Arial, sans-serif" font-size="18" font-weight="600">CHASSIS</text>
+  <rect x="65" y="75" width="58" height="49" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <path d="M83 75l32-23" fill="none" stroke="#58dbbf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M123 101h77q14 0 14 15v25h65" fill="none" stroke="#78c2ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="279" y="127" width="46" height="32" rx="4" fill="#344958" stroke="#718392" stroke-width="2"/>
+  <circle cx="290" cy="143" r="4" fill="#e7c785"/>
+  <circle cx="314" cy="143" r="4" fill="#e7c785"/>
+  <text x="91" y="179" text-anchor="middle" fill="#ecf0f1" font-family="Arial, sans-serif" font-size="16" font-weight="600">Cover switch</text>
+  <text x="302" y="179" text-anchor="middle" fill="#58dbbf" font-family="Arial, sans-serif" font-size="16" font-weight="600">CHASSIS</text>
+</svg>
