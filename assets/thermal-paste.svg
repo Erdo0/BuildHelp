@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Thermal paste syringe illustration">
+  <g transform="translate(44 66) rotate(-12 116 42)">
+    <path d="M4 25h38v34H4z" fill="#95a9b4" stroke="#d8e5e9" stroke-width="3"/>
+    <path d="M42 32h28v20H42z" fill="#ecf0f1"/>
+    <path d="M70 17h166a8 8 0 0 1 8 8v34a8 8 0 0 1-8 8H70z" fill="#314c60" stroke="#9eb8c4" stroke-width="3"/>
+    <path d="M237 27h27v30h-27z" fill="#b6cbd4"/>
+    <path d="M264 35h36v14h-36z" fill="#e5edef"/>
+    <path d="M299 39l17 3-17 3z" fill="#1abc9c"/>
+    <rect x="92" y="24" width="114" height="36" rx="3" fill="#1a252f"/>
+    <text x="149" y="47" fill="#ecf0f1" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">THERMAL PASTE</text>
+  </g>
+</svg>

@@ -6,7 +6,17 @@
   <title>Components | BuildHelp</title><link rel="icon" href="fan.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="components.js" defer></script>
 </head>
 <body>
-  <svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden"><filter id="case-white-cutout" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -1 -1 -1 0 3"/></filter></svg>
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute">
+    <defs>
+      <filter id="case-white-cutout" color-interpolation-filters="sRGB">
+        <!-- Fade the light studio backdrop while keeping the original RGB colors. -->
+        <feColorMatrix type="matrix" values="1 0 0 0 0
+                                            0 1 0 0 0
+                                            0 0 1 0 0
+                                           -4 -4 -4 10.8 0"/>
+      </filter>
+    </defs>
+  </svg>
   <header class="site-header">
     <div class="header-main">
       <a class="home-logo" href="index.html" aria-label="BuildHelp home">
@@ -20,7 +30,7 @@
     </nav>
   </header>
   <main class="container page-main parts-page">
-    <nav class="jump-nav" aria-label="Choose a component"><a href="#cpu">CPU</a><a href="#gpu">GPU</a><a href="#motherboard">Motherboard</a><a href="#ram">RAM</a><a href="#storage">Storage</a><a href="#psu">PSU</a><a href="#case">Case</a><a href="#cooling">Cooling</a></nav>
+    <nav class="jump-nav" aria-label="Choose a component"><a href="#cpu">CPU</a><a href="#gpu">GPU</a><a href="#motherboard">Motherboard</a><a href="#ram">RAM</a><a href="#storage">Storage</a><a href="#psu">PSU</a><a href="#case">Case</a><a href="#cooling">Cooling</a><a href="#thermal-paste">Thermal Paste</a></nav>
     <div class="component-grid">
       <article class="component-card cpu-catalog" id="cpu">
         <h2>CPU</h2>
@@ -608,7 +618,7 @@
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>E-ATX / ATX / mATX</dd></div><div><dt>GPU length</dt><dd>459 mm</dd></div><div><dt>CPU cooler</dt><dd>165 mm</dd></div><div><dt>PSU length</dt><dd>200 mm</dd></div><div><dt>Included fans</dt><dd>7 · 2 × F420 RGB triple frames + 1 × F120 RGB</dd></div><div><dt>Fan control / hub</dt><dd>NZXT Control Hub included</dd></div></dl>
         </div>
         <div class="cpu-product case-product">
-          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/torrent-rgb.jpg" alt="Fractal Design Torrent RGB PC case" loading="lazy"></span>
+          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/torrent-rgb-cutout.png" alt="Fractal Design Torrent RGB PC case" loading="lazy"></span>
           <div class="cpu-product-identity"><h3>Fractal Design Torrent RGB</h3><p>Very high budget · Airflow</p><p class="cpu-product-source">Specs: <a href="https://www.fractal-design.com/products/cases/torrent-series/torrent/torrent-rgb-black-tg-light-tint/" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>E-ATX / ATX / mATX</dd></div><div><dt>GPU length</dt><dd>461 mm</dd></div><div><dt>CPU cooler</dt><dd>188 mm</dd></div><div><dt>PSU length</dt><dd>230 mm</dd></div><div><dt>Included fans</dt><dd>5 · 2 × 180 + 3 × 140 mm</dd></div><div><dt>Fan control / hub</dt><dd>Nexus 9P Slim PWM hub</dd></div></dl>
         </div>
@@ -628,12 +638,12 @@
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>E-ATX / ATX / mATX</dd></div><div><dt>GPU length</dt><dd>413 mm</dd></div><div><dt>CPU cooler</dt><dd>185 mm</dd></div><div><dt>PSU length</dt><dd>290 mm</dd></div><div><dt>Included fans</dt><dd>3 × 140 mm PWM</dd></div><div><dt>Fan control / hub</dt><dd>Included fan hub</dd></div></dl>
         </div>
         <div class="cpu-product case-product case-aquarium">
-          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/o11-evo-rgb.jpg" alt="Lian Li O11 Dynamic EVO RGB PC case" loading="lazy"></span>
+          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/o11-evo-rgb-cutout.png" alt="Lian Li O11 Dynamic EVO RGB PC case" loading="lazy"></span>
           <div class="cpu-product-identity"><h3>Lian Li O11 Dynamic EVO RGB</h3><p>High budget · Aquarium</p><p class="cpu-product-source">Specs: <a href="https://lian-li.com/product/o11d-evo-rgb/" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>E-ATX / ATX / mATX</dd></div><div><dt>GPU length</dt><dd>455.7 mm</dd></div><div><dt>CPU cooler</dt><dd>167 mm</dd></div><div><dt>PSU length</dt><dd>Under 220 mm</dd></div><div><dt>Included fans</dt><dd>0 · add fans separately</dd></div><div><dt>Fan control / hub</dt><dd>No fan hub included</dd></div></dl>
         </div>
         <div class="cpu-product case-product">
-          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/lancool-216.jpg" alt="Lian Li LANCOOL 216 RGB PC case" loading="lazy"></span>
+          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/lancool-216-cutout.png" alt="Lian Li LANCOOL 216 RGB PC case" loading="lazy"></span>
           <div class="cpu-product-identity"><h3>Lian Li LANCOOL 216 RGB</h3><p>High budget · Airflow</p><p class="cpu-product-source">Specs: <a href="https://lian-li.com/product/lancool-216/" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>E-ATX / ATX / mATX</dd></div><div><dt>GPU length</dt><dd>392 mm</dd></div><div><dt>CPU cooler</dt><dd>180.5 mm</dd></div><div><dt>PSU length</dt><dd>Under 220 mm</dd></div><div><dt>Included fans</dt><dd>3 · 2 × 160 + 1 × 140 mm</dd></div><div><dt>Fan control / hub</dt><dd>SATA-powered PWM / ARGB hub</dd></div></dl>
         </div>
@@ -653,17 +663,17 @@
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>ATX / mATX</dd></div><div><dt>GPU length</dt><dd>420 mm</dd></div><div><dt>CPU cooler</dt><dd>175 mm</dd></div><div><dt>PSU length</dt><dd>185 mm</dd></div><div><dt>Included fans</dt><dd>6 · 2 × 140 + 4 × 120 mm</dd></div><div><dt>Fan control / hub</dt><dd>10-port PWM / ARGB controller</dd></div></dl>
         </div>
         <div class="cpu-product case-product case-aquarium">
-          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/cg580-4f-v2.jpg" alt="DeepCool CG580 4F V2 PC case" loading="lazy"></span>
+          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/cg580-4f-v2-cutout.png" alt="DeepCool CG580 4F V2 PC case" loading="lazy"></span>
           <div class="cpu-product-identity"><h3>DeepCool CG580 4F V2</h3><p>Mid budget · Aquarium</p><p class="cpu-product-source">Specs: <a href="https://deepcool.com/products/Cases/2025/21444.shtml" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>ATX / mATX</dd></div><div><dt>GPU length</dt><dd>410 mm</dd></div><div><dt>CPU cooler</dt><dd>176 mm</dd></div><div><dt>PSU length</dt><dd>210 mm</dd></div><div><dt>Included fans</dt><dd>4 × 120 mm PWM ARGB</dd></div><div><dt>Fan control / hub</dt><dd>LED button; no separate hub listed</dd></div></dl>
         </div>
         <div class="cpu-product case-product">
-          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/air-903-max-clean.jpg" alt="Montech AIR 903 MAX PC case" loading="lazy"></span>
+          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/air-903-max-clean-cutout.png" alt="Montech AIR 903 MAX PC case" loading="lazy"></span>
           <div class="cpu-product-identity"><h3>Montech AIR 903 MAX</h3><p>Mid budget · Airflow</p><p class="cpu-product-source">Specs: <a href="https://www.montechpc.com/air-903-max" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>E-ATX / ATX / mATX</dd></div><div><dt>GPU length</dt><dd>400 mm</dd></div><div><dt>CPU cooler</dt><dd>180 mm</dd></div><div><dt>PSU length</dt><dd>240 mm</dd></div><div><dt>Included fans</dt><dd>4 × 140 mm (3 ARGB)</dd></div><div><dt>Fan control / hub</dt><dd>6-port PWM / ARGB hub</dd></div></dl>
         </div>
         <div class="cpu-product case-product">
-          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/ch560.jpg" alt="DeepCool CH560 PC case" loading="lazy"></span>
+          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/ch560-cutout.png" alt="DeepCool CH560 PC case" loading="lazy"></span>
           <div class="cpu-product-identity"><h3>DeepCool CH560</h3><p>Mid budget · Airflow</p><p class="cpu-product-source">Specs: <a href="https://global.deepcool.com/products/Cases/fulltowercases/CH560-New-Generation-of-Airflow-Case/2023/17101.shtml" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>E-ATX / ATX / mATX</dd></div><div><dt>GPU length</dt><dd>380 mm</dd></div><div><dt>CPU cooler</dt><dd>175 mm</dd></div><div><dt>PSU length</dt><dd>170 mm</dd></div><div><dt>Included fans</dt><dd>4 · 3 × 140 + 1 × 120 mm ARGB</dd></div><div><dt>Fan control / hub</dt><dd>ARGB control module included</dd></div></dl>
         </div>
@@ -673,7 +683,7 @@
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>ATX / mATX</dd></div><div><dt>GPU length</dt><dd>360 mm</dd></div><div><dt>CPU cooler</dt><dd>170 mm</dd></div><div><dt>PSU length</dt><dd>220 mm</dd></div><div><dt>Included fans</dt><dd>2 × 120 mm AirGuide</dd></div><div><dt>Fan control / hub</dt><dd>No fan controller included</dd></div></dl>
         </div>
         <div class="cpu-product case-product">
-          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/forge-320r.jpg" alt="MSI MAG FORGE 320R AIRFLOW PC case" loading="lazy"></span>
+          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/forge-320r-cutout.png" alt="MSI MAG FORGE 320R AIRFLOW PC case" loading="lazy"></span>
           <div class="cpu-product-identity"><h3>MSI MAG FORGE 320R AIRFLOW</h3><p>Low budget · Airflow</p><p class="cpu-product-source">Specs: <a href="https://www.msi.com/PC-Case/MAG-FORGE-320R-AIRFLOW/Specification" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>ATX / mATX</dd></div><div><dt>GPU length</dt><dd>390 mm</dd></div><div><dt>CPU cooler</dt><dd>160 mm</dd></div><div><dt>PSU length</dt><dd>160 mm with HDD tray</dd></div><div><dt>Included fans</dt><dd>4 × 120 mm ARGB</dd></div><div><dt>Fan control / hub</dt><dd>6-port ARGB LED board; not fan-speed control</dd></div></dl>
         </div>
@@ -683,7 +693,7 @@
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>ATX / mATX</dd></div><div><dt>GPU length</dt><dd>360 mm</dd></div><div><dt>CPU cooler</dt><dd>170 mm</dd></div><div><dt>PSU length</dt><dd>220 mm</dd></div><div><dt>Included fans</dt><dd>3 × 120 mm AR120 RGB</dd></div><div><dt>Fan control / hub</dt><dd>No controller; motherboard ARGB</dd></div></dl>
         </div>
         <div class="cpu-product case-product">
-          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/cc560-v2.webp" alt="DeepCool CC560 V2 PC case" loading="lazy"></span>
+          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/cc560-v2-cutout.png" alt="DeepCool CC560 V2 PC case" loading="lazy"></span>
           <div class="cpu-product-identity"><h3>DeepCool CC560 V2</h3><p>Low budget · Airflow</p><p class="cpu-product-source">Specs: <a href="https://www.deepcool.com/products/Cases/CC560-V2-Mid-Tower-Airflow-Case/2023/17782.shtml" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>ATX / mATX</dd></div><div><dt>GPU length</dt><dd>370 mm</dd></div><div><dt>CPU cooler</dt><dd>165 mm</dd></div><div><dt>PSU length</dt><dd>170 mm</dd></div><div><dt>Included fans</dt><dd>4 × 120 mm LED</dd></div><div><dt>Fan control / hub</dt><dd>No fan controller listed</dd></div></dl>
         </div>
@@ -693,13 +703,115 @@
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>ATX / mATX</dd></div><div><dt>GPU length</dt><dd>330 mm</dd></div><div><dt>CPU cooler</dt><dd>160 mm</dd></div><div><dt>PSU length</dt><dd>160 mm with HDD tray</dd></div><div><dt>Included fans</dt><dd>6 × 120 mm Auto RGB</dd></div><div><dt>Fan control / hub</dt><dd>Standalone LED controller</dd></div></dl>
         </div>
         <div class="cpu-product case-product">
-          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/xpg-valor-air-plus-alt.jpg" alt="XPG VALOR AIR PLUS PC case" loading="lazy"></span>
+          <span class="cpu-image-frame case-image-frame"><img class="cpu-product-image case-product-image" src="assets/cases/xpg-valor-air-plus-alt-cutout.png" alt="XPG VALOR AIR PLUS PC case" loading="lazy"></span>
           <div class="cpu-product-identity"><h3>XPG VALOR AIR PLUS</h3><p>Low budget · Airflow</p><p class="cpu-product-source">Specs: <a href="https://www.xpg.com/en/xpg/pc-components-valor-air-plus?tab=spec" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
           <dl class="cpu-specs"><div><dt>Motherboard</dt><dd>ATX / mATX</dd></div><div><dt>GPU length</dt><dd>340 mm</dd></div><div><dt>CPU cooler</dt><dd>160 mm</dd></div><div><dt>PSU length</dt><dd>170 mm</dd></div><div><dt>Included fans</dt><dd>4 × 120 mm ARGB (MTA)</dd></div><div><dt>Fan control / hub</dt><dd>No fan controller included</dd></div></dl>
         </div>
         <p class="case-note">All 20 cases accept ATX and micro-ATX motherboards. Six use panoramic glass (aquarium style). Clearances are manufacturer limits for the stated version; front radiators, HDD cages, and cables can reduce usable space. Check the exact graphics card length, cooler height, and PSU depth before buying. Fans and controllers vary by case variant. Budget tiers are relative and store stock can change.</p>
       </article>
-      <article class="component-card" id="cooling"><span class="eyebrow">TEMPERATURE / COOLING</span><h2>Cooling</h2><p>A CPU cooler and case fans move heat away from the components.</p><h3>What to compare</h3><p>Choose a cooler suited to the processor and an airflow layout with clear intake and exhaust paths.</p><h3>Compatibility check</h3><p>Confirm the cooler mounting kit fits the socket and its height or radiator fits the case.</p></article>
+      <article class="component-card cooling-catalog" id="cooling">
+        <h2>Cooling</h2>
+        <h3 class="cooling-group-title">360 mm liquid coolers</h3>
+        <div class="cpu-product cooling-product">
+          <span class="cpu-image-frame cooling-image-frame"><img class="cpu-product-image" src="assets/cooling/arctic-360.png" alt="ARCTIC Liquid Freezer III Pro 360 CPU cooler" loading="lazy" style="--cpu-image-scale: 1.5"></span>
+          <div class="cpu-product-identity"><h3>ARCTIC Liquid Freezer III Pro 360</h3><p>360 mm AIO · thick radiator</p><p class="cpu-product-source">Specs and photo: <a href="https://www.arctic.de/Liquid-Freezer-III-Pro-360" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Radiator</dt><dd>398 × 120 × 38 mm</dd></div><div><dt>Fans</dt><dd>3 × 120 mm P12 Pro</dd></div><div><dt>Socket</dt><dd>AM4 / AM5 · LGA1700 / 1851</dd></div><div><dt>Fit check</dt><dd>Allow 63 mm for radiator + fans</dd></div></dl>
+        </div>
+        <div class="cpu-product cooling-product">
+          <span class="cpu-image-frame cooling-image-frame"><img class="cpu-product-image" src="assets/cooling/corsair-360.png" alt="Corsair NAUTILUS 360 RS CPU cooler" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>Corsair NAUTILUS 360 RS</h3><p>360 mm AIO · value</p><p class="cpu-product-source">Specs and photo: <a href="https://www.corsair.com/us/en/p/cpu-coolers/cw-9060089-ww/nautilus-360-rs-liquid-cpu-cooler-cw-9060089-ww" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Radiator</dt><dd>396 × 120 × 27 mm</dd></div><div><dt>Fans</dt><dd>3 × 120 mm RS120</dd></div><div><dt>Socket</dt><dd>AM4 / AM5 · LGA1700 / 1851</dd></div><div><dt>Fit check</dt><dd>Allow 52 mm for radiator + fans</dd></div></dl>
+        </div>
+        <div class="cpu-product cooling-product">
+          <span class="cpu-image-frame cooling-image-frame"><img class="cpu-product-image" src="assets/cooling/deepcool-720-overview.webp" alt="DeepCool LS720 SE CPU cooler" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>DeepCool LS720 SE</h3><p>360 mm AIO · ARGB</p><p class="cpu-product-source">Specs and photo: <a href="https://www.deepcool.com/products/Cooling/cpuliquidcoolers/LS720-SE-360mm-Liquid-CPU-Cooler/2022/16469.shtml" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Radiator</dt><dd>402 × 120 × 27 mm</dd></div><div><dt>Fans</dt><dd>3 × 120 mm ARGB</dd></div><div><dt>Socket</dt><dd>AM4 / AM5 · LGA1700</dd></div><div><dt>Fit check</dt><dd>Allow 52 mm for radiator + fans</dd></div></dl>
+        </div>
+        <h3 class="cooling-group-title">240 mm liquid coolers</h3>
+        <div class="cpu-product cooling-product">
+          <span class="cpu-image-frame cooling-image-frame"><img class="cpu-product-image" src="assets/cooling/arctic-240.png" alt="ARCTIC Liquid Freezer III Pro 240 CPU cooler" loading="lazy" style="--cpu-image-scale: 1.5"></span>
+          <div class="cpu-product-identity"><h3>ARCTIC Liquid Freezer III Pro 240</h3><p>240 mm AIO · thick radiator</p><p class="cpu-product-source">Specs and photo: <a href="https://www.arctic.de/en/Liquid-Freezer-III-Pro-240" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Radiator</dt><dd>277 × 120 × 38 mm</dd></div><div><dt>Fans</dt><dd>2 × 120 mm P12 Pro</dd></div><div><dt>Socket</dt><dd>AM4 / AM5 · LGA1700 / 1851</dd></div><div><dt>Fit check</dt><dd>Allow 63 mm for radiator + fans</dd></div></dl>
+        </div>
+        <div class="cpu-product cooling-product">
+          <span class="cpu-image-frame cooling-image-frame"><img class="cpu-product-image" src="assets/cooling/corsair-240.png" alt="Corsair NAUTILUS 240 RS CPU cooler" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>Corsair NAUTILUS 240 RS</h3><p>240 mm AIO · value</p><p class="cpu-product-source">Specs and photo: <a href="https://www.corsair.com/ww/en/p/cpu-coolers/CW-9060088-WW/nautilus-240-rs-liquid-cpu-cooler-cw-9060088-ww" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Radiator</dt><dd>276 × 120 × 27 mm</dd></div><div><dt>Fans</dt><dd>2 × 120 mm RS120</dd></div><div><dt>Socket</dt><dd>AM4 / AM5 · LGA1700 / 1851</dd></div><div><dt>Fit check</dt><dd>Allow 52 mm for radiator + fans</dd></div></dl>
+        </div>
+        <div class="cpu-product cooling-product">
+          <span class="cpu-image-frame cooling-image-frame"><img class="cpu-product-image" src="assets/cooling/deepcool-520-overview2.webp" alt="DeepCool LS520 SE CPU cooler" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>DeepCool LS520 SE</h3><p>240 mm AIO · ARGB</p><p class="cpu-product-source">Specs and photo: <a href="https://www.deepcool.com/products/Cooling/cpuliquidcoolers/LS520-SE-Liquid-CPU-Cooler-1851-1700-AM5/2022/16453.shtml" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Radiator</dt><dd>282 × 120 × 27 mm</dd></div><div><dt>Fans</dt><dd>2 × 120 mm ARGB</dd></div><div><dt>Socket</dt><dd>AM4 / AM5 · LGA1700 / 1851</dd></div><div><dt>Fit check</dt><dd>Allow 52 mm for radiator + fans</dd></div></dl>
+        </div>
+        <h3 class="cooling-group-title">Air coolers</h3>
+        <div class="cpu-product cooling-product">
+          <span class="cpu-image-frame cooling-image-frame"><img class="cpu-product-image" src="assets/cooling/phantom-spirit.png" alt="Thermalright Phantom Spirit 120 SE Black CPU cooler" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>Thermalright Phantom Spirit 120 SE Black</h3><p>Dual tower · strong value</p><p class="cpu-product-source">Specs and photo: <a href="https://www.thermalright.com/product/phantom-spirit-120-se-black/" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Height</dt><dd>154 mm</dd></div><div><dt>Fans</dt><dd>2 × 120 mm PWM</dd></div><div><dt>Heatpipes</dt><dd>7 × 6 mm</dd></div><div><dt>Socket</dt><dd>AM4 / AM5 · LGA1700 / 1851</dd></div></dl>
+        </div>
+        <div class="cpu-product cooling-product">
+          <span class="cpu-image-frame cooling-image-frame"><img class="cpu-product-image" src="assets/cooling/ak620-overview.webp" alt="DeepCool AK620 CPU cooler" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>DeepCool AK620</h3><p>Dual tower · balanced</p><p class="cpu-product-source">Specs and photo: <a href="https://www.deepcool.com/products/Cooling/cpuaircoolers/AK620-High-Performance-CPU-Cooler-1851-1700-AM5/2024/13067.shtml" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Height</dt><dd>160 mm</dd></div><div><dt>Fans</dt><dd>2 × 120 mm PWM</dd></div><div><dt>Heatpipes</dt><dd>6 × 6 mm</dd></div><div><dt>Socket</dt><dd>AM4 / AM5 · LGA1700 / 1851</dd></div></dl>
+        </div>
+        <div class="cpu-product cooling-product">
+          <span class="cpu-image-frame cooling-image-frame"><img class="cpu-product-image" src="assets/cooling/peerless-assassin.png" alt="Thermalright Peerless Assassin 120 SE Black CPU cooler" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>Thermalright Peerless Assassin 120 SE Black</h3><p>Dual tower · budget value</p><p class="cpu-product-source">Specs and photo: <a href="https://www.thermalright.com/product/peerless-assassin-120-se-black/" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Height</dt><dd>155 mm</dd></div><div><dt>Fans</dt><dd>2 × 120 mm PWM</dd></div><div><dt>Heatpipes</dt><dd>6 × 6 mm</dd></div><div><dt>Socket</dt><dd>AM4 / AM5 · LGA1700 / 1851</dd></div></dl>
+        </div>
+        <div class="cpu-product cooling-product">
+          <span class="cpu-image-frame cooling-image-frame"><img class="cpu-product-image" src="assets/cooling/freezer-36.png" alt="ARCTIC Freezer 36 Black CPU cooler" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>ARCTIC Freezer 36 Black</h3><p>Single tower · budget value</p><p class="cpu-product-source">Specs and photo: <a href="https://www.arctic.de/en/Freezer-36/ACFRE00121A" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Height</dt><dd>159 mm</dd></div><div><dt>Fans</dt><dd>2 × 120 mm PWM</dd></div><div><dt>Heatpipes</dt><dd>4 × 6 mm</dd></div><div><dt>Socket</dt><dd>AM4 / AM5 · LGA1700 / 1851</dd></div></dl>
+        </div>
+        <p class="cooling-note">Check the exact case mounting position and socket kit before buying. Radiator length and combined thickness matter; moving an air cooler fan upward for tall RAM may increase its total height.</p>
+      </article>
+      <article class="component-card thermal-paste-catalog" id="thermal-paste">
+        <h2>Thermal Paste</h2>
+        <p class="thermal-paste-intro">Thermal paste fills tiny gaps between the CPU and cooler. The first four are Tom's Hardware's 2026 conventional-paste picks; the other models come from its earlier tests.</p>
+        <div class="cpu-product thermal-paste-product">
+          <span class="cpu-image-frame thermal-paste-image-frame"><img class="cpu-product-image" src="assets/thermal-paste/duronaut.png" alt="Thermal Grizzly Duronaut syringe" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>Thermal Grizzly Duronaut</h3><p>Tom's Hardware #1 · Premium paste</p><p class="cpu-product-source">Ranking / photo: <a href="https://www.tomshardware.com/best-picks/best-thermal-paste" target="_blank" rel="noopener noreferrer">Tom's Hardware ↗</a> · Specs: <a href="https://www.thermal-grizzly.com/en/duronaut/s-tg-d-002" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Type</dt><dd>Conventional paste</dd></div><div><dt>Electrical conductivity</dt><dd>Non-conductive</dd></div><div><dt>Strength</dt><dd>Long-term stability</dd></div><div><dt>Available sizes</dt><dd>2 g / 6 g / 30 g</dd></div></dl>
+        </div>
+        <div class="cpu-product thermal-paste-product">
+          <span class="cpu-image-frame thermal-paste-image-frame"><img class="cpu-product-image" src="assets/thermal-paste/mx6-cutout.png" alt="ARCTIC MX-6 thermal paste syringe" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>ARCTIC MX-6</h3><p>Tom's Hardware #2 · Premium paste</p><p class="cpu-product-source">Ranking: <a href="https://www.tomshardware.com/best-picks/best-thermal-paste" target="_blank" rel="noopener noreferrer">Tom's Hardware ↗</a> · Specs / photo: <a href="https://www.arctic.de/en/MX-6/ACTCP00079A" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Type</dt><dd>Conventional paste</dd></div><div><dt>Electrical conductivity</dt><dd>Non-conductive</dd></div><div><dt>Strength</dt><dd>Easy to apply</dd></div><div><dt>Available sizes</dt><dd>2 g / 4 g / 8 g</dd></div></dl>
+        </div>
+        <div class="cpu-product thermal-paste-product">
+          <span class="cpu-image-frame thermal-paste-image-frame"><img class="cpu-product-image" src="assets/thermal-paste/frost-x45-cutout.png" alt="ID-COOLING FROST X45 thermal paste syringe" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>ID-COOLING FROST X45</h3><p>Tom's Hardware #3 · Standard paste</p><p class="cpu-product-source">Ranking: <a href="https://www.tomshardware.com/best-picks/best-thermal-paste" target="_blank" rel="noopener noreferrer">Tom's Hardware ↗</a> · Specs / photo: <a href="https://www.idcooling.com/product/detail?id=528" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Type</dt><dd>Conventional paste</dd></div><div><dt>Electrical conductivity</dt><dd>Non-conductive</dd></div><div><dt>Rated conductivity</dt><dd>15.2 W/mK</dd></div><div><dt>Strength</dt><dd>Strong value</dd></div></dl>
+        </div>
+        <div class="cpu-product thermal-paste-product">
+          <span class="cpu-image-frame thermal-paste-image-frame"><img class="cpu-product-image" src="assets/thermal-paste/nt-h2.jpg" alt="Noctua NT-H2 thermal paste syringe" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>Noctua NT-H2</h3><p>Tom's Hardware #4 · Standard paste</p><p class="cpu-product-source">Ranking / photo: <a href="https://www.tomshardware.com/best-picks/best-thermal-paste" target="_blank" rel="noopener noreferrer">Tom's Hardware ↗</a> · Specs: <a href="https://www.noctua.at/en/products/nt-h2-3-5g" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Type</dt><dd>Conventional paste</dd></div><div><dt>Electrical conductivity</dt><dd>Non-conductive</dd></div><div><dt>Strength</dt><dd>Easy to use and clean</dd></div><div><dt>Available sizes</dt><dd>3.5 g / 10 g</dd></div></dl>
+        </div>
+        <h3 class="thermal-paste-group-title">More tested pastes</h3>
+        <div class="cpu-product thermal-paste-product">
+          <span class="cpu-image-frame thermal-paste-image-frame"><img class="cpu-product-image" src="assets/thermal-paste/mx4.png" alt="ARCTIC MX-4 thermal paste syringe" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>ARCTIC MX-4</h3><p>Classic value option · Tested by Tom's Hardware</p><p class="cpu-product-source">Test: <a href="https://www.tomshardware.com/pc-components/cpus/here-are-the-tools-i-use-as-toms-hardware-resident-cpu-reviewer-a-cheap-aluminum-open-bench-thermal-paste-wipes-platform-labeled-external-power-buttons-and-more" target="_blank" rel="noopener noreferrer">Tom's Hardware ↗</a> · Specs / photo: <a href="https://www.arctic.de/en/MX-4" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Type</dt><dd>Conventional paste</dd></div><div><dt>Electrical conductivity</dt><dd>Non-conductive</dd></div><div><dt>Strength</dt><dd>Easy application</dd></div><div><dt>Available sizes</dt><dd>2–45 g</dd></div></dl>
+        </div>
+        <div class="cpu-product thermal-paste-product">
+          <span class="cpu-image-frame thermal-paste-image-frame"><img class="cpu-product-image" src="assets/thermal-paste/kryonaut-product.webp" alt="Thermal Grizzly Kryonaut syringe" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>Thermal Grizzly Kryonaut</h3><p>Enthusiast paste · Tested by Tom's Hardware</p><p class="cpu-product-source">Test: <a href="https://www.tomshardware.com/reviews/optimizing-graphics-cooling%2C4838-2.html" target="_blank" rel="noopener noreferrer">Tom's Hardware ↗</a> · Specs / photo: <a href="https://www.thermal-grizzly.com/en/kryonaut/s-tg-k-015-r" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Type</dt><dd>Conventional paste</dd></div><div><dt>Electrical conductivity</dt><dd>Non-conductive</dd></div><div><dt>Strength</dt><dd>Overclocking use</dd></div><div><dt>Available sizes</dt><dd>1 g / 1.5 ml / 3 ml / 10 ml</dd></div></dl>
+        </div>
+        <div class="cpu-product thermal-paste-product">
+          <span class="cpu-image-frame thermal-paste-image-frame"><img class="cpu-product-image" src="assets/thermal-paste/gc-extreme.png" alt="GELID GC-Extreme thermal paste syringe" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>GELID GC-Extreme</h3><p>Enthusiast paste · Tested by Tom's Hardware</p><p class="cpu-product-source">Test: <a href="https://www.tomshardware.com/reviews/thermal-paste-performance-benchmark%2C3616-11.html" target="_blank" rel="noopener noreferrer">Tom's Hardware ↗</a> · Specs / photo: <a href="https://gelidsolutions.com/product/thermalcompoundgcextreme10g-2/" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Type</dt><dd>Conventional paste</dd></div><div><dt>Electrical conductivity</dt><dd>Non-conductive</dd></div><div><dt>Strength</dt><dd>High mounting-pressure performance</dd></div><div><dt>Available sizes</dt><dd>1 g / 3.5 g / 10 g</dd></div></dl>
+        </div>
+        <div class="cpu-product thermal-paste-product">
+          <span class="cpu-image-frame thermal-paste-image-frame"><img class="cpu-product-image" src="assets/thermal-paste/nt-h1-cutout.png" alt="Noctua NT-H1 thermal paste syringe" loading="lazy"></span>
+          <div class="cpu-product-identity"><h3>Noctua NT-H1</h3><p>Established option · Tested by Tom's Hardware</p><p class="cpu-product-source">Test: <a href="https://www.tomshardware.com/reviews/thermal-paste-performance-benchmark%2C3616-11.html" target="_blank" rel="noopener noreferrer">Tom's Hardware ↗</a> · Specs / photo: <a href="https://www.noctua.at/en/products/nt-h1-3-5g" target="_blank" rel="noopener noreferrer">Manufacturer ↗</a></p></div>
+          <dl class="cpu-specs"><div><dt>Type</dt><dd>Conventional paste</dd></div><div><dt>Electrical conductivity</dt><dd>Non-conductive</dd></div><div><dt>Strength</dt><dd>Easy application</dd></div><div><dt>Available sizes</dt><dd>3.5 g / 10 g</dd></div></dl>
+        </div>
+        <p class="thermal-paste-note">The older tests use different hardware, so these extra models are not ranks #5–8 in the 2026 list. Check whether your cooler already includes paste. Thermal pads and liquid metal need different handling.</p>
+      </article>
     </div>
   </main><footer class="site-footer"><span>Build<strong>Help</strong></span><span>A practical guide to PC components and assembly.</span></footer>
 </body></html>
