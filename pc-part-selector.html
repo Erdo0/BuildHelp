@@ -2,55 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PC Part Selector | BuildHelp</title>
-  <link rel="icon" href="fan.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="selector-data.js" defer></script>
-  <script src="part-selector.js" defer></script>
+  <title>Redirecting | BuildHelp</title>
+  <script>location.replace('pc-part-selector/' + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=pc-part-selector/"></noscript>
 </head>
-<body>
-  <header class="site-header">
-    <div class="header-main">
-      <a class="home-logo" href="index.html" aria-label="BuildHelp home">
-        <img src="fan.svg" alt=""><span>Build<strong>Help</strong></span>
-      </a>
-      <a class="builder-link" href="pc-part-selector.html" aria-current="page"><img src="assets/menu-builder.svg" width="28" height="24" alt="">PC Part Selector</a>
-    </div>
-    <nav class="section-nav" aria-label="Site sections">
-      <a class="menu-link" href="motherboard-cable-navigation.html"><img class="nav-glyph" src="assets/menu-board.svg" width="20" height="20" alt="">Motherboard Cable Navigation</a>
-      <a class="menu-link" href="index.html#parts"><img class="nav-glyph" src="assets/menu-chip.svg" width="20" height="20" alt="">Parts</a>
-    </nav>
-  </header>
-  <main class="container selector-page">
-    <div class="selector-layout">
-      <section class="selector-list" aria-labelledby="selector-list-title">
-        <div class="selector-section-heading">
-          <h1 id="selector-list-title">Choose parts</h1>
-          <span id="selector-progress" aria-live="polite">0 of 8 selected</span>
-        </div>
-        <div id="selector-slots"></div>
-      </section>
-      <aside class="selector-summary" aria-labelledby="selector-summary-title">
-        <h2 id="selector-summary-title">Your build</h2>
-        <div id="selector-summary-items"></div>
-        <div class="selector-summary-footer">
-          <strong id="selector-summary-count">0 / 8 parts</strong>
-        </div>
-        <div id="selector-checks" class="selector-checks" aria-live="polite"></div>
-      </aside>
-    </div>
-  </main>
-  <dialog id="selector-dialog" class="selector-dialog" aria-labelledby="selector-dialog-title">
-    <div class="selector-dialog-head">
-      <div><span class="eyebrow">CHOOSE A COMPONENT</span><h2 id="selector-dialog-title">Select a part</h2></div>
-      <button type="button" id="selector-dialog-close" class="selector-close" aria-label="Close part selection">×</button>
-    </div>
-    <p id="selector-dialog-help" class="selector-dialog-help"></p>
-    <label class="selector-search-label" for="selector-search">Search models</label>
-    <input id="selector-search" type="search" placeholder="Search by model or specification" autocomplete="off">
-    <p id="selector-result-count" class="selector-result-count"></p>
-    <div id="selector-options" class="selector-options"></div>
-  </dialog>
-</body>
+<body><a href="pc-part-selector/">Continue to pc-part-selector</a></body>
 </html>

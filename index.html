@@ -7,17 +7,22 @@
   <title>BuildHelp | Start your PC build</title>
   <link rel="icon" href="fan.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script>
+    if (location.pathname.endsWith('/index.html')) {
+      history.replaceState(null, '', './' + location.search + location.hash);
+    }
+  </script>
 </head>
 <body>
   <header class="site-header">
     <div class="header-main">
-      <a class="home-logo" href="index.html" aria-label="BuildHelp home" aria-current="page">
+      <a class="home-logo" href="./" aria-label="BuildHelp home" aria-current="page">
         <img src="fan.svg" alt=""><span>Build<strong>Help</strong></span>
       </a>
-      <a class="builder-link" href="pc-part-selector.html"><img src="assets/menu-builder.svg" width="28" height="24" alt="">PC Part Selector</a>
+      <a class="builder-link" href="pc-part-selector/"><img src="assets/menu-builder.svg" width="28" height="24" alt="">PC Part Selector</a>
     </div>
     <nav class="section-nav" aria-label="Site sections">
-      <a class="menu-link" href="motherboard-cable-navigation.html"><img class="nav-glyph" src="assets/menu-board.svg" width="20" height="20" alt="">Motherboard Cable Navigation</a>
+      <a class="menu-link" href="motherboard-cable-navigation/"><img class="nav-glyph" src="assets/menu-board.svg" width="20" height="20" alt="">Motherboard Cable Navigation</a>
       <a class="menu-link" href="#parts"><img class="nav-glyph" src="assets/menu-chip.svg" width="20" height="20" alt="">Parts</a>
     </nav>
   </header>
@@ -70,7 +75,7 @@
       </section>
     </div>
     <section id="parts" tabindex="-1" class="parts" aria-label="PC components">
-      <a class="part" href="components.html#cpu">
+      <a class="part" href="components/#cpu">
         <svg class="part-photo" viewBox="42 39 328 395" aria-hidden="true">
           <defs>
             <clipPath id="outline-cpu">
@@ -81,7 +86,7 @@
         </svg>
         <span>CPU</span>
       </a>
-      <a class="part" href="components.html#gpu">
+      <a class="part" href="components/#gpu">
         <svg class="part-photo" viewBox="85 126 570 258" aria-hidden="true">
           <defs>
             <clipPath id="outline-gpu">
@@ -92,7 +97,7 @@
         </svg>
         <span>GPU</span>
       </a>
-      <a class="part" href="components.html#ram">
+      <a class="part" href="components/#ram">
         <svg class="part-photo" viewBox="0 0 1500 747" aria-hidden="true">
           <defs>
             <clipPath id="outline-ram">
@@ -103,7 +108,7 @@
         </svg>
         <span>RAM</span>
       </a>
-      <a class="part" href="components.html#motherboard">
+      <a class="part" href="components/#motherboard">
         <svg class="part-photo" viewBox="47 6 352 433" aria-hidden="true">
           <defs>
             <clipPath id="outline-motherboard">
@@ -114,7 +119,7 @@
         </svg>
         <span>Motherboard</span>
       </a>
-      <a class="part" href="components.html#storage">
+      <a class="part" href="components/#storage">
         <svg class="part-photo" viewBox="43 177 609 169" aria-hidden="true">
           <defs>
             <clipPath id="outline-ssd">
@@ -125,7 +130,7 @@
         </svg>
         <span>SSD</span>
       </a>
-      <a class="part" href="components.html#psu">
+      <a class="part" href="components/#psu">
         <svg class="part-photo" viewBox="75 25 772 610" aria-hidden="true">
           <defs>
             <clipPath id="outline-psu">
@@ -136,7 +141,7 @@
         </svg>
         <span>PSU</span>
       </a>
-      <a class="part" href="components.html#case">
+      <a class="part" href="components/#case">
         <svg class="part-photo" viewBox="211 103 1079 1296" aria-hidden="true">
           <defs>
             <clipPath id="outline-case">
@@ -147,12 +152,12 @@
         </svg>
         <span>Case</span>
       </a>
-      <a class="part" href="components.html#thermal-paste">
+      <a class="part" href="components/#thermal-paste">
         <img class="part-photo thermal-paste-tile-image" src="assets/thermal-paste/duronaut.png" alt="">
         <span>Thermal Paste</span>
       </a>
     </section>
-    <a class="cable-promo" href="motherboard-cable-navigation.html">
+    <a class="cable-promo" href="motherboard-cable-navigation/">
       <h2>No more Confusion, <strong>Motherboard Navigation.</strong></h2>
     </a>
   </main>
